@@ -26,7 +26,7 @@ rm -rf "$OUT/gen" "$OUT/classes" "$OUT/dex"; mkdir -p "$OUT"/{gen,classes,dex}
 aapt package -f -m -J "$OUT/gen" -M $SRC/AndroidManifest.xml -S $SRC/res -A $SRC/assets -I $RES_JAR \
   -0 wasm -F "$OUT/unaligned.apk"
 # java.* 는 안드로이드 것으로만 컴파일한다. PC 자바로 하면 휴대폰에 없는 클래스(람다용
-# LambdaMetafactory 등)를 써도 빌드가 통과하고, 앱은 켜자마자 꺼진다(1.0 이 그랬다).
+# LambdaMetafactory 등)를 써도 빌드가 통과하고, 앱은 켜자마자 꺼진다(첫 시험판이 그랬다).
 CORE="$OUT/android-core.jar"
 if [ ! -f "$CORE" ]; then
   python3 -I -c 'import sys,zipfile as z
