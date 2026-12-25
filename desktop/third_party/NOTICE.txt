@@ -1,0 +1,13 @@
+This app bundles the following open source software.
+
+three.js 0.188.0          MIT          https://github.com/mrdoob/three.js                 three.js.txt
+meshoptimizer (decoder)   MIT          https://github.com/zeux/meshoptimizer              meshoptimizer.txt
+ktx-parse                 MIT          https://github.com/donmccurdy/KTX-Parse            ktx-parse.txt
+zstddec                   MIT          https://github.com/donmccurdy/zstddec              zstddec.txt
+Zstandard (decoder)       BSD-3-Clause https://github.com/facebook/zstd                   zstd.txt
+Draco (decoder)           Apache-2.0   https://github.com/google/draco                    Apache-2.0.txt
+Basis Universal           Apache-2.0   https://github.com/BinomialLLC/basis_universal     Apache-2.0.txt
+
+Draco: Copyright The Draco Authors.
+Basis Universal (transcoder): Copyright Binomial LLC.
+Draco and Basis Universal are included unmodified, as distributed with three.js.
