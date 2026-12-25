@@ -1,0 +1,4 @@
+node_modules/
+build/
+signing/
+app/src/main/assets/app/
